@@ -1,7 +1,7 @@
 url: https://airesume.guru/api/healthz
-status: down
-code: 402
-responseTime: 113
-lastUpdated: 2026-12-27T02:22:37.627Z
+status: up
+code: 200
+responseTime: 248
+lastUpdated: 2026-12-27T15:56:54.624Z
 startTime: 2026-03-14T17:48:58.701Z
 generator: Upptime <https://github.com/upptime/upptime>
